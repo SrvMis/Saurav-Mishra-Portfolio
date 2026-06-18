@@ -1,0 +1,47 @@
+{
+  "collections": [
+    {
+      "collectionId": "projects",
+      "description": "Portfolio projects",
+      "documents": [
+        {
+          "documentId": "project1",
+          "fields": {
+            "title": "AI-Powered Academic Assistant",
+            "description": "Comprehensive AI educational assistant leveraging machine learning to enhance student productivity.",
+            "content": "Designed and developed comprehensive AI-powered educational assistant leveraging machine learning.",
+            "techStack": ["Python", "NLP", "Gemini API", "Firebase Studio", "Prompt Engineering"],
+            "url": "#",
+            "createdAt": { "_t": "serverTimestamp" },
+            "updatedAt": { "_t": "serverTimestamp" }
+          }
+        }
+      ]
+    },
+    {
+      "collectionId": "articles",
+      "description": "Blog articles",
+      "documents": []
+    },
+    {
+      "collectionId": "messages",
+      "description": "Contact messages from visitors",
+      "documents": []
+    },
+    {
+      "collectionId": "feedback",
+      "description": "Feedback from visitors",
+      "documents": []
+    },
+    {
+      "collectionId": "analytics",
+      "description": "Page view analytics",
+      "documents": []
+    },
+    {
+      "collectionId": "documents",
+      "description": "Secure document uploads by admin",
+      "documents": []
+    }
+  ]
+}

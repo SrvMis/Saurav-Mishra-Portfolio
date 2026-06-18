@@ -1,0 +1,6 @@
+{
+  "name": "Saurav Mishra Portfolio",
+  "description": "A personal portfolio and interactive resume with an AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,38 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Helper function to check if the user is the portfolio owner (Saurav)
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == 'sauravmishra7681@gmail.com';
+    }
+
+    match /projects/{project} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    
+    match /articles/{article} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    
+    match /messages/{message} {
+      allow create: if true; // anyone can send a message
+      allow read, update, delete: if isAdmin(); // only admin can read
+    }
+
+    match /feedback/{feedback} {
+      allow create: if true; // anyone can submit feedback
+      allow read, update, delete: if isAdmin();
+    }
+    
+    match /analytics/{event} {
+      allow create: if true; // track visits
+      allow read, update, delete: if isAdmin();
+    }
+
+    match /documents/{doc} {
+      allow read, write: if isAdmin(); // completely private
+    }
+  }
+}
